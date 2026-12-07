@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arslan Ashraf | CA Student & Aspiring Finance Professional</title>
+<meta name="description" content="Arslan Ashraf — ICAP CAF student in Lahore building a future in accounting, finance and business.">
+<meta name="theme-color" content="#0a1220">
+<meta property="og:title" content="Arslan Ashraf | CA Student & Aspiring Finance Professional">
+<meta property="og:description" content="Learn. Analyze. Grow. Building a future in accounting & finance.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arslanashrafca.github.io">
+<meta property="og:image" content="https://arslanashrafca.github.io/assets/arslan-photo.jpg">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav"><a href="#home" class="logo">AA.</a>
+<button id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="menu" aria-label="Main">
+<a href="#home">Home</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journal">Journal</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+<button id="motionBtn" class="ghost" aria-pressed="false">Reduce motion</button></nav></header>
+
+<main>
+<section id="home" class="hero">
+ <div class="portrait tilt">
+  <div class="ring"></div>
+  <img id="photo" src="assets/arslan-photo.jpg" alt="Portrait of Arslan Ashraf" width="360" height="360">
+  <div id="photoPh" class="ph" hidden>AA<small>PHOTO PLACEHOLDER<br>Add assets/arslan-photo.jpg</small></div>
+ </div>
+ <div class="heroText">
+  <p class="eyebrow">CA Student | ICAP | Aspiring Chartered Accountant</p>
+  <h1>ARSLAN ASHRAF</h1>
+  <h2>Building a Future in <em>Accounting &amp; Finance.</em></h2>
+  <p class="tag">Learn. Analyze. Grow.</p>
+  <p>A dedicated CAF student at the Institute of Chartered Accountants of Pakistan, focused on learning, integrity and professional growth. Lahore, Pakistan.</p>
+  <div class="btns">
+   <a class="btn gold" href="#journey">Explore My Journey</a>
+   <a class="btn" href="assets/Arslan-Ashraf-CV.pdf" download>Download My CV</a>
+   <a class="btn" href="https://www.linkedin.com/in/arslan-ashraf-0954843ba/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+   <a class="btn" href="#contact">Contact Me</a>
+  </div>
+ </div>
+</section>
+
+<section id="about"><h3 class="sec">01 — About Me</h3>
+ <div class="two">
+  <div class="glass"><p>I am a dedicated CAF student at ICAP, pursuing Chartered Accountancy with a strong interest in financial reporting, auditing, taxation, and business analysis.</p>
+  <p>My academic journey has developed a disciplined and analytical approach to problem-solving and understanding complex technical concepts. Guided by integrity, precision, and consistency, I believe that continuous learning and strong professional ethics are the foundations of long-term success in the field of Accounting.</p>
+  <p>I am eager to connect with professionals, learn from industry experts, and explore opportunities that contribute to my growth as a future Chartered Accountant.</p></div>
+  <div class="grid small">
+   <div class="card tilt"><b>⚖ Values</b><p>Integrity, precision, consistency, professional ethics.</p></div>
+   <div class="card tilt"><b>🎯 Learning goals</b><p>Complete CAF, then continue through the ICAP qualification.</p></div>
+   <div class="card tilt"><b>🔍 Interests</b><p>Accounting, finance, audit, tax, reporting, business analysis, investment, entrepreneurship, technology and AI.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="journey"><h3 class="sec">02 — My Academic &amp; CA Journey</h3>
+ <ol class="timeline">
+  <li class="card tilt"><span>Completed</span><h4>Intermediate</h4></li>
+  <li class="card tilt"><span>Cleared</span><h4>PRC</h4></li>
+  <li class="card tilt now"><span>● Current stage — Ongoing</span><h4>CAF</h4></li>
+  <li class="card tilt"><span>Cleared</span><h4>CAF Papers</h4><p>3 papers cleared</p></li>
+ </ol></section>
+
+<section id="certificates"><h3 class="sec">03 — Certificates &amp; Achievements</h3>
+ <div id="filters" class="filters" role="group" aria-label="Certificate categories"></div>
+ <div id="certGrid" class="grid"></div></section>
+
+<section id="skills"><h3 class="sec">04 — Skills &amp; Areas of Interest</h3>
+ <div class="grid" id="skillGrid"></div>
+ <p class="note">Skills will be updated as I gain practical experience.</p></section>
+
+<section id="projects"><h3 class="sec">05 — Projects &amp; Professional Work</h3><div id="projGrid" class="grid"></div></section>
+<section id="journal"><h3 class="sec">06 — Learning Journal</h3><div id="artGrid" class="grid"></div></section>
+
+<section id="cv"><h3 class="sec">07 — Curriculum Vitae</h3>
+ <div class="glass cvBox">
+  <iframe id="cvFrame" src="assets/Arslan-Ashraf-CV.pdf" title="CV preview"></iframe>
+  <a class="btn gold" href="assets/Arslan-Ashraf-CV.pdf" download>Download CV (PDF)</a>
+ </div></section>
+
+<section id="contact"><h3 class="sec">08 — Let's Connect</h3>
+ <div class="two">
+  <div class="glass"><p>📧 <a href="mailto:malikarslan05432@gmail.com">malikarslan05432@gmail.com</a></p>
+  <p>💼 <a href="https://www.linkedin.com/in/arslan-ashraf-0954843ba/" target="_blank" rel="noopener">LinkedIn</a></p><p>📍 Lahore, Pakistan</p></div>
+  <form id="form" class="glass" novalidate>
+   <label>Name<input name="name" required></label>
+   <label>Email<input name="email" type="email" required></label>
+   <label>Subject<input name="subject" required></label>
+   <label>Message<textarea name="message" rows="5" required></textarea></label>
+   <input name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+   <button class="btn gold" type="submit">Send Message</button>
+   <p id="status" role="status"></p>
+  </form>
+ </div></section>
+</main>
+<footer>© Arslan Ashraf · <a href="#home">Back to top ↑</a></footer>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true"><div class="mbox"><button id="close" aria-label="Close">✕</button><div id="mbody"></div></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data/site-data.js"></script>
+<script src="js/main.js"></script>
+</body></html>
